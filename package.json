@@ -1,0 +1,20 @@
+{
+  "name": "@superinstance/substrate-witness-log",
+  "version": "0.1.0",
+  "description": "The witness log: a typed chain of observations. The substrate's lived memory.",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "keywords": [
+    "witness-log",
+    "observation",
+    "substrate",
+    "jev-quilt",
+    "doctrine",
+    "memory"
+  ],
+  "author": "SuperInstance",
+  "license": "MIT",
+  "dependencies": {
+    "@superinstance/observation-primitive": "file:../observation-primitive"
+  }
+}
